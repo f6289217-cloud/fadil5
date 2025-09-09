@@ -46,7 +46,7 @@ async function getusers2() {
 products.map((item) => {
             return `
               <div class="fatima1">       
-<img src="${item.images}" alt="">
+<img src="${item.thumbnail}" alt="">
 <div class="card1  ">
              <h5>${item.title}</h5>
             <p>${item.price}</p>
